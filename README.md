@@ -7,7 +7,7 @@ A Node-RED node to get, update, append, and clear cell values in a Google Sheet 
 Install from the Node-RED palette manager (Menu → Manage palette → Install), or from the command line inside your Node-RED user directory (typically `~/.node-red`):
 
 ```
-npm install node-red-contrib-google-sheets
+npm install @avoylenko/node-red-contrib-google-sheets
 ```
 
 ### Requirements
@@ -84,10 +84,11 @@ Values configured in the node take precedence over message properties.
 
 ## Example flow
 
-An example flow demonstrating all four methods ships with the package: Menu → Import → Examples → node-red-contrib-google-sheets.
+An example flow demonstrating all four methods ships with the package: Menu → Import → Examples → @avoylenko/node-red-contrib-google-sheets.
 
 ## Changes in 2.0
 
+- Published under a new name: `@avoylenko/node-red-contrib-google-sheets`. The original `node-red-contrib-google-sheets` package remains at 1.1.2. Uninstall it before installing this one — both register the same `GSheet`/`gauth` node types, and Node-RED cannot load two packages that provide the same types.
 - Requires Node.js >= 18.
 - Migrated from the monolithic `googleapis` package to the much smaller `@googleapis/sheets` client.
 - The Google Drive OAuth scope is no longer requested; only the `spreadsheets` scope is used.
